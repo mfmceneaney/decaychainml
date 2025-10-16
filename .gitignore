@@ -1,0 +1,6 @@
+__pycache__
+.*_cache
+*.egg-info
+data
+experiments
+app/registry
